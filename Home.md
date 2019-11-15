@@ -1,3 +1,33 @@
+# Reglas de juego 
+El juego consiste en un tablaero con rejillas donde caen las fichas de cada jugador, distinguidas por su color (Amarrillo y Rojo).<br/>
+Cada jugador en su turno deja caer una de sus fichas en la columna donde quiera tirar, por lo que solo elige la columna donde tirar no la fila, el primer jugador que consigue alinear 4 fichas de su color, horizontalmente, verticalmente o en diagonal gana la partida.<br/>
+Si la rejilla se llena completamente sin que ningún jugador logre alinear 4 fichas de su color, la partida es declarada empate.<br/>
+![Teblero conecta 4](https://upload.wikimedia.org/wikipedia/commons/e/e9/Connect4.PNG)
 
-Delgado Espinosa José Zabdiel
-Agreguen sus nombres.
+# Desarrollo de una IA que logre jugar conecta 4
+
+## IA Random.
+Como primer aproximación 
+
+## Usando teoria de juegos.
+Pueden existir 21^10 tableros distintos.
+
+## Sistema de puntajes.
+
+## Predicción de movimientos
+
+## Algoritmo Max-Min
+
+## Aproximación con distintas estructuras
+### Lista
+### Pila
+### Cola
+### Tabla ha-ash
+### Árbol
+### Árbol Binario de busqueda
+### Árbol AVL
+### Árbol B
+
+# Conclusión
+
+# Jojos References
