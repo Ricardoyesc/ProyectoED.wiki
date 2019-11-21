@@ -31,7 +31,9 @@ De esta forma, se atenderían primero las jugadas más importantes, pero al igua
 ### Tabla ha-ash
 ### Árbol
 ### Árbol Binario de busqueda
+Es una mejor opción que los anteriores ya que nos ayuda a visualizar de donde viene cada juego, es posible hacerlo de esta manera, el problema es que al ser binario solo es posible tener dos hijos, al querer hacer una tirada es necesario generar un arbol de 3 niveles y se desperdiciaria un nodo, lo cual, lo hace poco eficiente ya que al querer "ver" las siguientes n jugadas tendriamos que hacer un arbol de 3*n niveles. 
 ### Árbol AVL
+Similarmente al ABB al ser binario nos limita al requerir 3 niveles por tiradas, pero lo complica más al tener que estar balanceado ya que al generar un arbol binario de 3 niveles y solo requerir 7 hijos, sobraría uno, lo cual desbalancearía al arbol y obligatoriamente tendriamos que realizar rotaciones, lo cual nos quitaría tiempo en procesos y que hacer una busqueda sería poco eficiente encontrar de donde vino cada tiro al momento despues de que se encuentre balanceado. 
 ### Árbol B
 
 # Conclusión
