@@ -26,6 +26,8 @@ Sin embargo, estoy seguro de que se podría implementar de otra manera, pero me 
 Por otra lado, no seria muy "inteligente" el algoritmo, ya que no sería capaz de prever los movimientos del usuario, por lo tanto la mayoría de tiros serian solo para evitar perder.
 ### Pila
 ### Cola
+En este caso con una cola utilizaría una cola de prioridad, en donde definiría tres prioridades, la más importante serian las jugadas que hacen que la "maquina" gane , en segunda prioridad pondría las jugadas que evitan que pierda, y por ultimo las jugadas que no hacen que ganes ni pierdas.
+De esta forma, se atenderían primero las jugadas más importantes, pero al igual que la lista, no seria muy "inteligente". 
 ### Tabla ha-ash
 ### Árbol
 ### Árbol Binario de busqueda
