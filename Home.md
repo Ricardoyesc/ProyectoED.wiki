@@ -20,6 +20,10 @@ Pueden existir 21^10 tableros distintos.
 
 ## Aproximación con distintas estructuras
 ### Lista
+Si intentáramos hacer estas búsquedas utilizando cualquier tipo de lista, yo lo implementaría de la siguiente manera:
+a partir del primer tiro del usuario generaría una lista con los siguientes 7 posibles tiros que puede hacer la "maquina", evaluaría uno por uno para revisar cual puede ser una jugada ganadora, o en su defecto, cual jugada podría evitar que perdiera.
+Sin embargo, estoy seguro de que se podría implementar de otra manera, pero me parece que esta seria la más fácil.
+Por otra lado, no seria muy "inteligente" el algoritmo, ya que no sería capaz de prever los movimientos del usuario, por lo tanto la mayoría de tiros serian solo para evitar perder.
 ### Pila
 ### Cola
 ### Tabla ha-ash
