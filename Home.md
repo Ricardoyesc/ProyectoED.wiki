@@ -29,13 +29,15 @@ Al igual que la lista no se puede representar la información en una pila como t
 En este caso con una cola utilizaría una cola de prioridad, en donde definiría tres prioridades, la más importante serian las jugadas que hacen que la "maquina" gane , en segunda prioridad pondría las jugadas que evitan que pierda, y por ultimo las jugadas que no hacen que ganes ni pierdas.
 De esta forma, se atenderían primero las jugadas más importantes, pero al igual que la lista, no seria muy "inteligente". 
 ### Tabla ha-ash
+Al tener que solicitar memoria lo adecuado sería pedir el doble del que se va a ocupar, pero los juegos incluso disminuyendo lo mas posible, solicitaria mucho espacio.
 ### Árbol
 ### Árbol Binario de busqueda
 Es una mejor opción que los anteriores ya que nos ayuda a visualizar de donde viene cada juego, es posible hacerlo de esta manera, el problema es que al ser binario solo es posible tener dos hijos, al querer hacer una tirada es necesario generar un arbol de 3 niveles y se desperdiciaria un nodo, lo cual, lo hace poco eficiente ya que al querer "ver" las siguientes n jugadas tendriamos que hacer un arbol de 3*n niveles. 
 ### Árbol AVL
-Similarmente al ABB al ser binario nos limita al requerir 3 niveles por tiradas, pero lo complica más al tener que estar balanceado ya que al generar un arbol binario de 3 niveles y solo requerir 7 hijos, sobraría uno, lo cual desbalancearía al arbol y obligatoriamente tendriamos que realizar rotaciones, lo cual nos quitaría tiempo en procesos y que hacer una busqueda sería poco eficiente encontrar de donde vino cada tiro al momento despues de que se encuentre balanceado. 
+Similarmente al ABB al ser binario nos limita al requerir 3 niveles por tiradas, pero lo complica más al tener que estar balanceado ya que al generar un arbol binario de 3 niveles y solo requerir 7 hijos, sobraría uno, lo cual desbalancearía al arbol y obligatoriamente tendríamos que realizar rotaciones, lo cual nos quitaría tiempo en procesos y que hacer una busqueda sería poco eficiente encontrar de donde vino cada tiro al momento despues de que se encuentre balanceado. 
 ### Árbol B
-
+El inconveniente de usar árbol B es al momento de generar el árbol ya que se debe generar todos los estados en el mismo nivel, entonces la relación de padres e hijos lo hace inconveniente.
+Por otra parte el uso de disco duro lo hace mejor a la hora de poder generar mas niveles, pero el inconveniente viene al momento de tratar de buscar la mejor jugara que seria necesario pasar los datos del disco duro, lo cual lo haría más lento, ya que en cada paso copiaría una parte del árbol y después recorrerlo  
 # Conclusión
 
 # Jojos References
