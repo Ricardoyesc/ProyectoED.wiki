@@ -13,8 +13,9 @@ El tamaño del árbol del juego es el número total de las instancias posibles q
 La complejidad del árbol de juego del conecta 4 es aproximadamente de 21^10 por lo que si quisiéramos generar una estructura con todos los caminos posibles y esta solo utilizara 1 byte ocuparía alrededor de 10000000000 terabytes por lo que su construcción es imposible.
 ## Sistema de puntajes.
 Ya que la construcción de todo el árbol de de juego es imposible de crear utilizaremos un sistema de puntaje para darle "inteligencia" suficiente a la máquina para tomar la decisión de donde tirar para esto puntuamos el valor de cada jugada los distintos valores son:<br>
-* Tirar una ficha en el centro: 2pts.
-* Completar 2 fichas juntas: 3pts.
+* Completar 2 fichas juntas: 5pts.
+* Completar 3 fichas 20pts
+* Completar 4 fichas 1000pts
 ## Predicción de movimientos
 Con el sistema de puntaje implementado la máquina empieza a hacer jugadas basadas en la información del juego, sin embargo toda esta información es muy básica, cuando un humano juega intenta anticipar los movimientos de su rival cosa que la máquina no logra con esta aproximación para ello se genera información parcial del árbol de juego con todas las posibles jugadas del rival y también se le da una puntuación, esto con el motivo de simular el pensamiento del rival.
 ## Algoritmo Max-Min
